@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Pricing Packages | AMD Accounting Firm</title>
+<meta name="description" content="Starter $199, Growth $399, Enterprise $799 - flexible monthly accounting plans.">
+<meta name="author" content="MarketAIFlow - https://marketaiflow.com/">
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230F172A'/%3E%3Cpath d='M16 46L26 18H34L44 46H37L35 39H25L23 46H16ZM27 33H33L30 24L27 33Z' fill='%233B82F6'/%3E%3Ccircle cx='48' cy='42' r='5' fill='%23F59E0B'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
+<script src="https://cdn.tailwindcss.com"></script>
+<script>
+tailwind.config={theme:{extend:{fontFamily:{sans:['Inter','sans-serif'],display:['Plus Jakarta Sans','sans-serif']},colors:{navy:{800:'#1E293B',900:'#0F172A',950:'#020617'},emerald:{50:'#EFF6FF',100:'#DBEAFE',300:'#93C5FD',400:'#60A5FA',500:'#3B82F6',600:'#2563EB',700:'#1D4ED8',800:'#1E40AF',900:'#1E3A8A'}}}}};
+</script>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+<link rel="stylesheet" href="style.css">
+</head>
+<body class="bg-slate-50 text-slate-800 font-sans antialiased flex flex-col min-h-screen">
+<div data-include="topbar"></div>
+<header data-include="header" class="sticky top-0 z-50 glass-nav border-b border-slate-200/80 shadow-sm"></header>
+<main class="flex-grow">
+<div class="bg-navy-900 text-white py-16 text-center"><div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8"><span class="text-emerald-400 font-bold text-xs uppercase tracking-widest">Transparent Pricing</span><h1 class="font-display text-4xl sm:text-5xl font-extrabold mt-2">Simple Monthly Packages</h1><p class="text-slate-300 max-w-2xl mx-auto mt-3">No hidden hourly surprises. Scale your accounting support as your business grows.</p><div class="mt-8 inline-flex items-center bg-navy-800 p-1.5 rounded-2xl border border-white/10"><button id="bill-monthly" onclick="setBilling('monthly')" class="px-5 py-2 rounded-xl text-sm font-bold bg-emerald-500 text-navy-950 transition">Monthly</button><button id="bill-annual" onclick="setBilling('annual')" class="px-5 py-2 rounded-xl text-sm font-bold text-slate-300 hover:text-white transition">Annual (Save 15%)</button></div></div></div>
+<div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16 grid md:grid-cols-3 gap-8"><div class="bg-white rounded-3xl p-8 border border-slate-200 shadow-sm flex flex-col"><h3 class="font-display text-xl font-bold text-navy-900">Starter</h3><p class="text-sm text-slate-500 mt-1">For freelancers & new LLCs</p><div class="my-6"><span class="font-display text-4xl font-extrabold text-navy-900" id="price-starter">$199</span><span class="text-slate-500 text-sm">/month</span></div><ul class="space-y-3 text-sm text-slate-700 mb-8 flex-grow"><li><i class="fa-solid fa-check text-emerald-500 mr-2"></i>Up to 100 transactions/mo</li><li><i class="fa-solid fa-check text-emerald-500 mr-2"></i>QuickBooks, Zoho, or Xero</li><li><i class="fa-solid fa-check text-emerald-500 mr-2"></i>Monthly bank reconciliation</li><li><i class="fa-solid fa-check text-emerald-500 mr-2"></i>P&L & Balance Sheet reports</li></ul><button onclick="navigateTo('consultation')" class="w-full py-3 rounded-xl border border-navy-900 text-navy-900 font-bold hover:bg-navy-900 hover:text-white transition">Choose Starter</button></div>
+<div class="bg-navy-900 text-white rounded-3xl p-8 border-2 border-emerald-500 shadow-2xl flex flex-col relative"><span class="absolute -top-3.5 left-1/2 -translate-x-1/2 bg-emerald-500 text-navy-950 text-xs font-extrabold uppercase px-4 py-1 rounded-full">Most Popular</span><h3 class="font-display text-xl font-bold">Growth</h3><p class="text-sm text-slate-400 mt-1">For scaling SMBs & agencies</p><div class="my-6"><span class="font-display text-4xl font-extrabold text-emerald-400" id="price-growth">$399</span><span class="text-slate-400 text-sm">/month</span></div><ul class="space-y-3 text-sm text-slate-200 mb-8 flex-grow"><li><i class="fa-solid fa-check text-emerald-400 mr-2"></i>Up to 400 transactions/mo</li><li><i class="fa-solid fa-check text-emerald-400 mr-2"></i>Dedicated Account Manager</li><li><i class="fa-solid fa-check text-emerald-400 mr-2"></i>A/P, A/R & Payroll journal sync</li><li><i class="fa-solid fa-check text-emerald-400 mr-2"></i>Quarterly tax-readiness review</li></ul><button onclick="navigateTo('consultation')" class="w-full py-3 rounded-xl bg-emerald-500 hover:bg-emerald-600 text-navy-950 font-bold transition">Choose Growth</button></div>
+<div class="bg-white rounded-3xl p-8 border border-slate-200 shadow-sm flex flex-col"><h3 class="font-display text-xl font-bold text-navy-900">Enterprise</h3><p class="text-sm text-slate-500 mt-1">Full-service CFO & Tax</p><div class="my-6"><span class="font-display text-4xl font-extrabold text-navy-900" id="price-enterprise">$799</span><span class="text-slate-500 text-sm">/month</span></div><ul class="space-y-3 text-sm text-slate-700 mb-8 flex-grow"><li><i class="fa-solid fa-check text-emerald-500 mr-2"></i>Unlimited transactions & entities</li><li><i class="fa-solid fa-check text-emerald-500 mr-2"></i>Weekly reconciliation & close</li><li><i class="fa-solid fa-check text-emerald-500 mr-2"></i>USA Federal & State tax prep</li><li><i class="fa-solid fa-check text-emerald-500 mr-2"></i>1-on-1 monthly CFO advisory</li></ul><button onclick="navigateTo('consultation')" class="w-full py-3 rounded-xl border border-navy-900 text-navy-900 font-bold hover:bg-navy-900 hover:text-white transition">Choose Enterprise</button></div></div>
+</main>
+<footer data-include="footer"></footer>
+<script src="main.js"></script>
+</body>
+</html>

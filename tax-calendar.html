@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>2026 USA Tax Calendar | AMD Accounting Firm</title>
+<meta name="description" content="2026 USA federal tax deadlines: 1040, 1120-S, 1065, quarterly estimated taxes.">
+<meta name="author" content="MarketAIFlow - https://marketaiflow.com/">
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230F172A'/%3E%3Cpath d='M16 46L26 18H34L44 46H37L35 39H25L23 46H16ZM27 33H33L30 24L27 33Z' fill='%233B82F6'/%3E%3Ccircle cx='48' cy='42' r='5' fill='%23F59E0B'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
+<script src="https://cdn.tailwindcss.com"></script>
+<script>
+tailwind.config={theme:{extend:{fontFamily:{sans:['Inter','sans-serif'],display:['Plus Jakarta Sans','sans-serif']},colors:{navy:{800:'#1E293B',900:'#0F172A',950:'#020617'},emerald:{50:'#EFF6FF',100:'#DBEAFE',300:'#93C5FD',400:'#60A5FA',500:'#3B82F6',600:'#2563EB',700:'#1D4ED8',800:'#1E40AF',900:'#1E3A8A'}}}}};
+</script>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+<link rel="stylesheet" href="style.css">
+</head>
+<body class="bg-slate-50 text-slate-800 font-sans antialiased flex flex-col min-h-screen">
+<div data-include="topbar"></div>
+<header data-include="header" class="sticky top-0 z-50 glass-nav border-b border-slate-200/80 shadow-sm"></header>
+<main class="flex-grow">
+<div class="bg-navy-900 text-white py-16 text-center"><div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8"><span class="text-emerald-400 font-bold text-xs uppercase tracking-widest">IRS Compliance</span><h1 class="font-display text-4xl sm:text-5xl font-extrabold mt-2">2026 USA Tax Calendar</h1><p class="text-slate-300 max-w-2xl mx-auto mt-3">Stay ahead of every federal filing deadline with our filterable 2026 schedule.</p></div></div>
+<div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 py-14"><div class="flex flex-wrap justify-center gap-2 mb-10"><button onclick="filterTax('all')" class="tax-filter px-4 py-2 rounded-xl text-sm font-bold bg-navy-900 text-white">All Deadlines</button><button onclick="filterTax('corporate')" class="tax-filter px-4 py-2 rounded-xl text-sm font-bold bg-white border border-slate-200 text-slate-700">S-Corp / Partnership</button><button onclick="filterTax('individual')" class="tax-filter px-4 py-2 rounded-xl text-sm font-bold bg-white border border-slate-200 text-slate-700">Individual / C-Corp</button><button onclick="filterTax('quarterly')" class="tax-filter px-4 py-2 rounded-xl text-sm font-bold bg-white border border-slate-200 text-slate-700">Quarterly Estimated</button></div><div id="tax-list" class="space-y-4"><div class="tax-item bg-white rounded-2xl p-5 border border-slate-200 flex flex-col sm:flex-row sm:items-center justify-between gap-3" data-cat="quarterly"><div><span class="text-xs font-bold uppercase text-amber-700 bg-amber-100 px-2.5 py-1 rounded-md">Jan 15, 2026</span><h3 class="font-bold text-navy-900 mt-1.5">Q4 2025 Estimated Tax Payment Due (Form 1040-ES)</h3></div><span class="text-xs text-slate-500 font-semibold">Quarterly Estimated</span></div><div class="tax-item bg-white rounded-2xl p-5 border border-slate-200 flex flex-col sm:flex-row sm:items-center justify-between gap-3" data-cat="corporate"><div><span class="text-xs font-bold uppercase text-emerald-700 bg-emerald-100 px-2.5 py-1 rounded-md">Mar 16, 2026</span><h3 class="font-bold text-navy-900 mt-1.5">S-Corp (1120-S) & Partnership (1065) Tax Returns Due</h3></div><span class="text-xs text-slate-500 font-semibold">S-Corp / Partnership</span></div><div class="tax-item bg-white rounded-2xl p-5 border border-slate-200 flex flex-col sm:flex-row sm:items-center justify-between gap-3" data-cat="individual"><div><span class="text-xs font-bold uppercase text-blue-700 bg-blue-100 px-2.5 py-1 rounded-md">Apr 15, 2026</span><h3 class="font-bold text-navy-900 mt-1.5">Individual (1040) & C-Corp (1120) Returns Due + Q1 Estimated Tax</h3></div><span class="text-xs text-slate-500 font-semibold">Individual / C-Corp</span></div><div class="tax-item bg-white rounded-2xl p-5 border border-slate-200 flex flex-col sm:flex-row sm:items-center justify-between gap-3" data-cat="quarterly"><div><span class="text-xs font-bold uppercase text-amber-700 bg-amber-100 px-2.5 py-1 rounded-md">Jun 15, 2026</span><h3 class="font-bold text-navy-900 mt-1.5">Q2 2026 Estimated Tax Payment Due</h3></div><span class="text-xs text-slate-500 font-semibold">Quarterly Estimated</span></div><div class="tax-item bg-white rounded-2xl p-5 border border-slate-200 flex flex-col sm:flex-row sm:items-center justify-between gap-3" data-cat="corporate"><div><span class="text-xs font-bold uppercase text-emerald-700 bg-emerald-100 px-2.5 py-1 rounded-md">Sep 15, 2026</span><h3 class="font-bold text-navy-900 mt-1.5">Extended S-Corp & Partnership Returns Due + Q3 Estimated Tax</h3></div><span class="text-xs text-slate-500 font-semibold">S-Corp / Partnership</span></div><div class="tax-item bg-white rounded-2xl p-5 border border-slate-200 flex flex-col sm:flex-row sm:items-center justify-between gap-3" data-cat="individual"><div><span class="text-xs font-bold uppercase text-blue-700 bg-blue-100 px-2.5 py-1 rounded-md">Oct 15, 2026</span><h3 class="font-bold text-navy-900 mt-1.5">Extended Individual (1040) & C-Corp (1120) Returns Due</h3></div><span class="text-xs text-slate-500 font-semibold">Individual / C-Corp</span></div></div></div>
+</main>
+<footer data-include="footer"></footer>
+<script src="main.js"></script>
+</body>
+</html>
